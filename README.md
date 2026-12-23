@@ -18,7 +18,7 @@
 
 ## About
 
-I'm a second-year ENTC student with a creative, systems-oriented way of looking at innovative solutions and upgradation. My interests extend across electronics and software, technology markets, marketing and business strategy, as well as emerging fields such as biotechnology and nanotechnology. I enjoy visualising ideas, exploring how different disciplines connect, and developing them into practical projects.
+I'm a second-year ENTC student with a creative, systems-oriented way of looking at innovative solutions and upgradation. My interests and focus extend across electronics and telecommunication, technology markets, marketing and business strategy as well as emerging fields such as biotechnology and nanotechnology. I enjoy visualising ideas, exploring how different technologies connect and integrate by developing them into practical projects.
 
 ## Featured Projects
 
