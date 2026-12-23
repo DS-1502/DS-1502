@@ -77,7 +77,7 @@ A technology markets and investment research terminal for sector analysis, marke
 
 - **Engineering:** Embedded systems, electronics, sensors and next-generation semiconductors
 - **Science & Research:** Nanotechnology, biotechnology, computational biology and R&D
-- **Business:** Technology markets, trading, marketing, product thinking and strategy
+- **Business:** Market dynamics with trending concepts,Future innovative technology upgradation,Substantial output through process enhancement
 
 ## Tools & Technologies
 
